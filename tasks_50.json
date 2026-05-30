@@ -1,0 +1,402 @@
+[
+    {
+        "task_id": 1,
+        "start_time": 609,
+        "end_time": 620,
+        "duration": 11,
+        "priority": 9,
+        "energy_cost": 10.47
+    },
+    {
+        "task_id": 2,
+        "start_time": 403,
+        "end_time": 418,
+        "duration": 15,
+        "priority": 8,
+        "energy_cost": 9.95
+    },
+    {
+        "task_id": 3,
+        "start_time": 580,
+        "end_time": 592,
+        "duration": 12,
+        "priority": 5,
+        "energy_cost": 15.41
+    },
+    {
+        "task_id": 4,
+        "start_time": 707,
+        "end_time": 719,
+        "duration": 12,
+        "priority": 3,
+        "energy_cost": 6.16
+    },
+    {
+        "task_id": 5,
+        "start_time": 352,
+        "end_time": 364,
+        "duration": 12,
+        "priority": 6,
+        "energy_cost": 8.7
+    },
+    {
+        "task_id": 6,
+        "start_time": 798,
+        "end_time": 811,
+        "duration": 13,
+        "priority": 2,
+        "energy_cost": 12.59
+    },
+    {
+        "task_id": 7,
+        "start_time": 779,
+        "end_time": 788,
+        "duration": 9,
+        "priority": 2,
+        "energy_cost": 12.36
+    },
+    {
+        "task_id": 8,
+        "start_time": 189,
+        "end_time": 207,
+        "duration": 18,
+        "priority": 7,
+        "energy_cost": 11.45
+    },
+    {
+        "task_id": 9,
+        "start_time": 213,
+        "end_time": 223,
+        "duration": 10,
+        "priority": 1,
+        "energy_cost": 13.87
+    },
+    {
+        "task_id": 10,
+        "start_time": 184,
+        "end_time": 194,
+        "duration": 10,
+        "priority": 10,
+        "energy_cost": 11.14
+    },
+    {
+        "task_id": 11,
+        "start_time": 553,
+        "end_time": 563,
+        "duration": 10,
+        "priority": 6,
+        "energy_cost": 5.59
+    },
+    {
+        "task_id": 12,
+        "start_time": 114,
+        "end_time": 122,
+        "duration": 8,
+        "priority": 7,
+        "energy_cost": 4.53
+    },
+    {
+        "task_id": 13,
+        "start_time": 109,
+        "end_time": 122,
+        "duration": 13,
+        "priority": 5,
+        "energy_cost": 9.42
+    },
+    {
+        "task_id": 14,
+        "start_time": 194,
+        "end_time": 208,
+        "duration": 14,
+        "priority": 1,
+        "energy_cost": 14.68
+    },
+    {
+        "task_id": 15,
+        "start_time": 970,
+        "end_time": 975,
+        "duration": 5,
+        "priority": 4,
+        "energy_cost": 4.79
+    },
+    {
+        "task_id": 16,
+        "start_time": 872,
+        "end_time": 886,
+        "duration": 14,
+        "priority": 8,
+        "energy_cost": 18.2
+    },
+    {
+        "task_id": 17,
+        "start_time": 724,
+        "end_time": 742,
+        "duration": 18,
+        "priority": 1,
+        "energy_cost": 18.8
+    },
+    {
+        "task_id": 18,
+        "start_time": 643,
+        "end_time": 651,
+        "duration": 8,
+        "priority": 6,
+        "energy_cost": 4.96
+    },
+    {
+        "task_id": 19,
+        "start_time": 947,
+        "end_time": 957,
+        "duration": 10,
+        "priority": 2,
+        "energy_cost": 6.52
+    },
+    {
+        "task_id": 20,
+        "start_time": 323,
+        "end_time": 336,
+        "duration": 13,
+        "priority": 2,
+        "energy_cost": 15.17
+    },
+    {
+        "task_id": 21,
+        "start_time": 390,
+        "end_time": 400,
+        "duration": 10,
+        "priority": 6,
+        "energy_cost": 6.61
+    },
+    {
+        "task_id": 22,
+        "start_time": 136,
+        "end_time": 152,
+        "duration": 16,
+        "priority": 1,
+        "energy_cost": 19.05
+    },
+    {
+        "task_id": 23,
+        "start_time": 986,
+        "end_time": 994,
+        "duration": 8,
+        "priority": 2,
+        "energy_cost": 6.44
+    },
+    {
+        "task_id": 24,
+        "start_time": 279,
+        "end_time": 295,
+        "duration": 16,
+        "priority": 3,
+        "energy_cost": 12.92
+    },
+    {
+        "task_id": 25,
+        "start_time": 92,
+        "end_time": 112,
+        "duration": 20,
+        "priority": 8,
+        "energy_cost": 26.92
+    },
+    {
+        "task_id": 26,
+        "start_time": 219,
+        "end_time": 232,
+        "duration": 13,
+        "priority": 4,
+        "energy_cost": 8.6
+    },
+    {
+        "task_id": 27,
+        "start_time": 882,
+        "end_time": 887,
+        "duration": 5,
+        "priority": 1,
+        "energy_cost": 2.59
+    },
+    {
+        "task_id": 28,
+        "start_time": 627,
+        "end_time": 639,
+        "duration": 12,
+        "priority": 5,
+        "energy_cost": 8.18
+    },
+    {
+        "task_id": 29,
+        "start_time": 915,
+        "end_time": 926,
+        "duration": 11,
+        "priority": 3,
+        "energy_cost": 11.58
+    },
+    {
+        "task_id": 30,
+        "start_time": 583,
+        "end_time": 589,
+        "duration": 6,
+        "priority": 4,
+        "energy_cost": 4.58
+    },
+    {
+        "task_id": 31,
+        "start_time": 916,
+        "end_time": 935,
+        "duration": 19,
+        "priority": 9,
+        "energy_cost": 17.47
+    },
+    {
+        "task_id": 32,
+        "start_time": 47,
+        "end_time": 53,
+        "duration": 6,
+        "priority": 9,
+        "energy_cost": 8.86
+    },
+    {
+        "task_id": 33,
+        "start_time": 90,
+        "end_time": 100,
+        "duration": 10,
+        "priority": 7,
+        "energy_cost": 6.91
+    },
+    {
+        "task_id": 34,
+        "start_time": 689,
+        "end_time": 700,
+        "duration": 11,
+        "priority": 1,
+        "energy_cost": 13.98
+    },
+    {
+        "task_id": 35,
+        "start_time": 254,
+        "end_time": 263,
+        "duration": 9,
+        "priority": 1,
+        "energy_cost": 12.41
+    },
+    {
+        "task_id": 36,
+        "start_time": 772,
+        "end_time": 781,
+        "duration": 9,
+        "priority": 8,
+        "energy_cost": 12.25
+    },
+    {
+        "task_id": 37,
+        "start_time": 606,
+        "end_time": 618,
+        "duration": 12,
+        "priority": 2,
+        "energy_cost": 6.79
+    },
+    {
+        "task_id": 38,
+        "start_time": 747,
+        "end_time": 759,
+        "duration": 12,
+        "priority": 10,
+        "energy_cost": 14.76
+    },
+    {
+        "task_id": 39,
+        "start_time": 509,
+        "end_time": 520,
+        "duration": 11,
+        "priority": 5,
+        "energy_cost": 7.61
+    },
+    {
+        "task_id": 40,
+        "start_time": 431,
+        "end_time": 449,
+        "duration": 18,
+        "priority": 4,
+        "energy_cost": 14.28
+    },
+    {
+        "task_id": 41,
+        "start_time": 369,
+        "end_time": 374,
+        "duration": 5,
+        "priority": 8,
+        "energy_cost": 7.09
+    },
+    {
+        "task_id": 42,
+        "start_time": 791,
+        "end_time": 796,
+        "duration": 5,
+        "priority": 6,
+        "energy_cost": 4.31
+    },
+    {
+        "task_id": 43,
+        "start_time": 154,
+        "end_time": 173,
+        "duration": 19,
+        "priority": 9,
+        "energy_cost": 22.69
+    },
+    {
+        "task_id": 44,
+        "start_time": 456,
+        "end_time": 471,
+        "duration": 15,
+        "priority": 7,
+        "energy_cost": 19.88
+    },
+    {
+        "task_id": 45,
+        "start_time": 934,
+        "end_time": 941,
+        "duration": 7,
+        "priority": 4,
+        "energy_cost": 5.14
+    },
+    {
+        "task_id": 46,
+        "start_time": 79,
+        "end_time": 96,
+        "duration": 17,
+        "priority": 2,
+        "energy_cost": 18.93
+    },
+    {
+        "task_id": 47,
+        "start_time": 530,
+        "end_time": 546,
+        "duration": 16,
+        "priority": 7,
+        "energy_cost": 22.42
+    },
+    {
+        "task_id": 48,
+        "start_time": 169,
+        "end_time": 176,
+        "duration": 7,
+        "priority": 3,
+        "energy_cost": 9.65
+    },
+    {
+        "task_id": 49,
+        "start_time": 910,
+        "end_time": 920,
+        "duration": 10,
+        "priority": 8,
+        "energy_cost": 13.45
+    },
+    {
+        "task_id": 50,
+        "start_time": 790,
+        "end_time": 801,
+        "duration": 11,
+        "priority": 1,
+        "energy_cost": 15.82
+    }
+]
