@@ -1,42 +1,42 @@
 # Task Scheduling Optimization
 
-Uydu görev zamanlama problemini üç farklı yaklaşımla çözen ve sonuçlarını karşılaştıran bir çalışma:
-**Açgözlü (Greedy)**, **Benzetilmiş Tavlama (Simulated Annealing)** ve **Genetik Algoritma (GA)**.
+A study that solves a satellite task scheduling problem with three different approaches and
+compares their results: **Greedy**, **Simulated Annealing (SA)**, and **Genetic Algorithm (GA)**.
 
 ## Problem
 
-Bir uydunun gerçekleştirebileceği bir görev listesi vardır. Her görevin bir başlangıç/bitiş zamanı,
-öncelik puanı ve enerji (batarya) maliyeti bulunur. Amaç, aşağıdaki kısıtlar altında
-**programa alınan görevlerin toplam öncelik skorunu en yükseğe çıkarmaktır**:
+A satellite has a list of candidate tasks. Each task has a start/end time, a priority score, and an
+energy (battery) cost. The goal is to **maximize the total priority score of the scheduled tasks**
+subject to the following constraints:
 
-- **Batarya kısıtı:** Seçilen görevlerin toplam enerji maliyeti, uydunun batarya kapasitesini aşamaz.
-- **Zaman çakışması kısıtı:** Zaman aralıkları kesişen iki görev aynı anda programa alınamaz.
+- **Battery constraint:** The total energy cost of the selected tasks cannot exceed the satellite's battery capacity.
+- **Time-overlap constraint:** Two tasks whose time intervals overlap cannot be scheduled together.
 
-## Algoritmalar
+## Algorithms
 
-| Dosya | Yöntem | Açıklama |
-|-------|--------|----------|
-| [greedy_scheduler.py](greedy_scheduler.py) | Greedy | Görevleri önceliğe göre büyükten küçüğe sıralar; kısıtlar elverdikçe sırayla ekler. Hızlı ama yerel optimuma takılabilir. |
-| [sa_scheduler.py](sa_scheduler.py) | Simulated Annealing | Rastgele bir sıralamadan başlar; komşu çözümleri (swap) sıcaklığa bağlı olasılıkla kabul ederek yerel tuzaklardan kaçar. |
-| [ga_scheduler.py](ga_scheduler.py) | Genetic Algorithm | Sıralı çaprazlama (OX), swap mutasyonu ve elitizm ile popülasyonu nesiller boyunca evrimleştirir. |
+| File | Method | Description |
+|------|--------|-------------|
+| [greedy_scheduler.py](greedy_scheduler.py) | Greedy | Sorts tasks by priority in descending order and adds them one by one as long as the constraints allow. Fast, but can get stuck in a local optimum. |
+| [sa_scheduler.py](sa_scheduler.py) | Simulated Annealing | Starts from a random ordering; accepts neighbor solutions (swaps) with a temperature-dependent probability to escape local optima. |
+| [ga_scheduler.py](ga_scheduler.py) | Genetic Algorithm | Evolves a population over generations using order crossover (OX), swap mutation, and elitism. |
 
-Yardımcı dosyalar:
+Helper files:
 
-- [data_generator.py](data_generator.py) — Rastgele sentetik görev veri seti üretir.
-- [benchmark.py](benchmark.py) — Üç algoritmayı aynı veri seti üzerinde çalıştırıp skor ve çalışma süresini `matplotlib` ile karşılaştırır.
-- [tasks_50.json](tasks_50.json) — 50 görevlik örnek veri seti.
+- [data_generator.py](data_generator.py) — Generates a random synthetic task dataset.
+- [benchmark.py](benchmark.py) — Runs the three algorithms on the same dataset and compares their score and runtime with `matplotlib`.
+- [tasks_50.json](tasks_50.json) — A sample dataset of 50 tasks.
 
-## Kurulum
+## Installation
 
 ```bash
 pip install matplotlib
 ```
 
-> Algoritma dosyaları yalnızca standart kütüphaneyi kullanır; `matplotlib` sadece `benchmark.py` için gereklidir.
+> The algorithm files only use the standard library; `matplotlib` is required only for `benchmark.py`.
 
-## Kullanım
+## Usage
 
-Her algoritmayı tek başına çalıştırabilirsin:
+Run each algorithm on its own:
 
 ```bash
 python greedy_scheduler.py
@@ -44,21 +44,21 @@ python sa_scheduler.py
 python ga_scheduler.py
 ```
 
-Üçünü karşılaştıran benchmark grafiğini üretmek için:
+Generate the benchmark comparison chart:
 
 ```bash
 python benchmark.py
 ```
 
-Yeni bir veri seti oluşturmak için:
+Create a new dataset:
 
 ```bash
 python data_generator.py
 ```
 
-## Veri Formatı
+## Data Format
 
-Her görev şu alanlardan oluşur:
+Each task consists of the following fields:
 
 ```json
 {
@@ -71,8 +71,8 @@ Her görev şu alanlardan oluşur:
 }
 ```
 
-## Parametreler
+## Parameters
 
-Varsayılan batarya kapasitesi `max_battery = 200.0`'dır. Algoritma ayarları
-(SA için `max_iterations`, `cooling_rate`; GA için `pop_size`, `generations`, `mutation_rate`)
-ilgili dosyalardaki fonksiyon parametrelerinden değiştirilebilir.
+The default battery capacity is `max_battery = 200.0`. The algorithm settings
+(`max_iterations`, `cooling_rate` for SA; `pop_size`, `generations`, `mutation_rate` for GA)
+can be adjusted via the function parameters in the corresponding files.
